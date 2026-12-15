@@ -1,0 +1,13 @@
+# data files - the assignment says not to put these in the repo
+train.csv
+open_validation.csv
+*.csv
+
+# python
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+
+# output
+dashboard.png
