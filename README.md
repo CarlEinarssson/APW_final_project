@@ -1,11 +1,7 @@
 # APW_final_project
 Final project for the advanced python workshops with LINC-stem
 
-## Run
-Put `train.csv` and `open_validation.csv` in this folder (they are not in the repo), then:
-
-    pip install polars numpy matplotlib
-    python strategy.py
+BY: Carl Einarsson & Olle Korsgren
 
 ## Our workflow
 
