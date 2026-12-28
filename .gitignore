@@ -7,3 +7,7 @@ __pycache__/
 
 # output
 dashboard.png
+
+# data (får inte ligga i repot)
+train.csv
+open_validation.csv
